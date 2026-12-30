@@ -142,3 +142,5 @@ res := p.BooleanEvaluation(context.Background(), "some-flag", false, evalCtx)
 | PARSE_ERROR    | A required `DefaultVariant` does not exist, or, the stored flag configuration cannot be parsed into the `StoredFlag` struct |
 | TYPE_MISMATCH  | The responses value type does not match that of the request.                                                                |
 | FLAG_NOT_FOUND | The requested flag key does not have an associated environment variable.                                                    |
+
+Proof: a change to documentation only.

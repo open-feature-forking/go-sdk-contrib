@@ -21,3 +21,5 @@ Interested in contributing? Great, we'd love your help! To get started, take a l
 ## License
 
 Apache 2.0 - See [LICENSE](./LICENSE) for more information.
+
+Proof: a change to documentation only.
